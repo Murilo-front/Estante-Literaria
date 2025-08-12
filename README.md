@@ -2,7 +2,7 @@
 
 ### 📝 Descrição
 
-Projeto desenvolvido com o intuito de praticar criação e interação com bancos de dados utilizando do `MySQL`. Simulando dados de vendas e cadastros de funcionários para organização intetrna sobre a situação do saldo de cada um.
+Projeto desenvolvido com o intuito de praticar criação e interação com bancos de dados utilizando do `MySQL`. Simulando dados de vendas e cadastros de funcionários para organização interna sobre a situação do saldo de cada um.
 
 ### 🔄 Diagrama Geral
 
@@ -41,7 +41,6 @@ mysql -u root -p -e "CREATE DATABASE banco_funcionarios;"
 
 # Importação das tabelas e dados
 mysql -u root -p banco_funcionarios < banco_funcionarios/create_tables.sql
-
 mysql -u root -p banco_funcionarios < banco_funcionarios/insert_data.sql
 ```
 
@@ -53,7 +52,6 @@ mysql -u root -p -e "CREATE DATABASE banco_vendas;"
 
 # Importação das tabelas e dados
 mysql -u root -p banco_vendas < banco_vendas/create_tables.sql
-
 mysql -u root -p banco_vendas < banco_vendas/insert_data.sql
 ```
 
